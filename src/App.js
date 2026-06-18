@@ -1,11 +1,11 @@
 import logo from './logo.svg';
 import './App.css';
-import ToDo from './ToDo';
+import WeatherApp from './WeatherApp';
 
 function App() {
   return (
     <div>
-      <ToDo></ToDo>
+      <WeatherApp></WeatherApp>
     </div>
   );
 }
